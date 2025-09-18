@@ -1,0 +1,5 @@
+{
+  "name": "Recruitment Poster Generator",
+  "description": "An AI-powered app to generate professional recruitment posters. Configure company settings once, then create posters with dynamic content for different recruitment campaigns.",
+  "requestFramePermissions": []
+}
